@@ -93,3 +93,8 @@ Comparer les 140 configurations et les 14 boss dans les éditions autonome et ww
 Cosmo Citrouille is a Canvas-based arcade game with 140 generated level configurations across 14 galaxies, 14 bosses, local progression and two difficulty modes. Each level requires 800 points within 120 seconds of simulation time, with boss defeat where applicable. The browser and Capacitor web editions must be checked separately. No signed APK or IPA, new device test or deployment is claimed.
 
 [Notice de droits](LICENSE.md) : droits réservés pour les contributions originales concernées.
+
+## Contrôle continu de la révision
+
+Contrôle systématique sur chaque révision main et PR : logique des 140 mondes, 800 points, chronomètre, vérification statique tactile/PWA. Aucun essai physique ni publication Pages effectués par ce workflow.
+Les résultats sont consultables dans [GitHub Actions](https://github.com/Nikoju1977/Cosmo-citrouille/actions). La réussite du contrôle ne constitue pas une qualification complète.
