@@ -5,7 +5,11 @@ html=(ROOT/"www"/"index.html").read_text(encoding="utf-8")
 
 def test_140_worlds_14_bosses():
     assert "length:140" in game
-    assert game.count("bossName:")==14
+    # Count definitions, not ternary expressions using world.bossName.
+    import re
+    boss_names = re.findall(r"\bbossName\s*:\s*'([^']+)'", game)
+    assert len(boss_names) == 14
+    assert len(set(boss_names)) == 14
     assert "step===9" in game
 
 def test_points_and_time_goal():
